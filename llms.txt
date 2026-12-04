@@ -1,0 +1,100 @@
+# JPClock
+
+> JPClock ist eine Web-App zur Arbeitszeiterfassung für kleine Betriebe mit Minijobbern, Teil- und Vollzeitkräften, entwickelt von der JP Codelabs GmbH.
+
+Sie ersetzt Papierzettel, Stechuhr und Excel-Tabelle: Deine Leute stempeln am eigenen Handy, Schichtplan, Gleitzeitkonto, Urlaub, Minijob-Grenze und Monatszettel fürs Lohnbüro stecken in derselben App.
+
+## Für wen
+
+Arbeitszeiterfassung für kleine Betriebe. Ohne Zettel, ohne Zusatzmodule. Deine Leute stempeln am eigenen Handy. Du planst die Schichten, gibst Mehrzeit frei und schickst am Monatsende die Monatszettel ans Lohnbüro. Für Minijob, Teilzeit und Vollzeit.
+
+## Funktionen
+
+- **Digitale Stechuhr auf dem eigenen Handy:** Kommen, Pause, Gehen: ein Tipp. Deine Leute sehen ihre Schicht von heute und wie viel Zeit schon zählt. Du siehst im Büro live, wer da ist.
+- **Gleitzeitkonto in der App:** Jeder Monat wird gegen das Soll aus dem Vertrag gerechnet und aufs Konto gebucht. Feiertage, Urlaub und Krankheit senken das Soll.
+- **Urlaub und Krankheit:** Urlaub wird in der App beantragt, eine Krankmeldung ist schnell abgeschickt. Jeder sieht seine übrigen Urlaubstage und den Stand seiner Anträge.
+- **Schichtplan für alle sichtbar:** Deine Leute sehen ihre Woche mit allen Schichten auf dem Handy. Ändert sich eine Schicht, steht das am Tag dran, bis sie es gesehen haben.
+- **Zeiterfassung für Minijobber mit Blick auf die Grenze:** Für Minijobber hinterlegst du die Monatsgrenze. Die Stunden laufen sichtbar gegen das Limit. Kurz vor der Grenze erscheint ein Hinweis in deiner Aufgabenliste.
+- **Monatszettel als PDF, CSV fürs Lohnbüro:** Am Monatsende lädst du die Monatszettel als PDF herunter, einzeln oder für alle auf einmal, mit Unterschriftsfeldern. Die angerechnete Zeit gibt es als CSV für dein Lohnbüro. Abtippen fällt weg.
+- **Schichten planen:** Der Schichtplan zeigt alle Mitarbeiter und Tage auf einen Blick, mit Vorlagen wie Früh, Normal und Spät. Bei Minijobbern siehst du schon beim Planen, ob ein Monat über die Grenze gehen würde.
+- **Live sehen, was heute los ist:** Wer ist da, wer fehlt, wer ist über der Schicht? Die Übersicht „Heute“ legt die geplante Schicht neben die gestempelte Zeit.
+- **Alles Offene in einer Liste:** Mehrzeit, Korrekturanträge, Urlaub und Krankmeldungen landen in einer Aufgabenliste. Deine Leute ändern ihre Zeiten nur per Antrag, du bestätigst, und jede Änderung steht im Protokoll.
+
+## Datenschutz und Hosting
+
+Arbeitszeiten sind Personaldaten. Deshalb liegen sie in Deutschland, und die Nachweise zum Datenschutz holst du direkt in der App ein.
+
+- **Server in Deutschland:** Die App und ihre Datenbank laufen bei Hetzner in Deutschland.
+- **AVV in der App:** Den Vertrag zur Auftragsverarbeitung bestätigst du in der App. Wer wann welche Fassung bestätigt hat, wird festgehalten.
+- **Datenschutzinfo fürs Team:** Deine Mitarbeiter lesen und bestätigen die Datenschutzinformation in der App. Kommt eine neue Fassung, fragt die App erneut.
+- **Keine Tracker:** In der App gibt es keine Tracker. Auf dieser Website übrigens auch nicht.
+
+## Start
+
+JPClock ist eine Web-App (PWA). Es gibt nichts zu installieren und kein Passwort zu vergessen.
+
+- **Wir richten mit dir ein:** JP Codelabs richtet JPClock persönlich mit dir ein: Firma, Schichten, Mitarbeiter.
+- **Einladung per Mail:** Deine Mitarbeiter bekommen eine Einladung per E-Mail. Ein Passwort brauchen sie nicht.
+- **Aushang in die Halle:** Den Aushang mit QR-Code druckst du aus der App. Scannen, App auf den Startbildschirm legen, fertig. Ohne App-Store, auf Android, iPhone und im Browser.
+
+## Preise
+
+29 € im Monat, 5 Mitarbeiter inklusive. Jeder weitere 2,50 €.
+
+- Admins kostenlos. Deaktivierte Mitarbeiter kosten nichts. Gezählt wird der höchste Stand aktiver Mitarbeiter im Monat.
+- Alles inklusive: Stempeln, Gleitzeitkonto, Urlaub und Krankheit, Schichtplanung, Minijob-Prognose, Monatszettel als PDF, CSV fürs Lohnbüro. Keine Module, keine Einrichtungsgebühr.
+- Monatlich kündbar. Bei Jahreszahlung: 12 Monate zum Preis von 11.
+- Alle Preise netto zzgl. USt., nur für Betriebe.
+- Startpreis sichern: Wer bis 30.06.2027 einen Vertrag abschließt, zahlt 24 Monate ab Vertragsbeginn diese Preise (Grundpreis und Preis je Mitarbeiter).
+- 30 Tage kostenlos testen. Ohne Zahlungsdaten und ohne automatische Verlängerung. Ein Vertrag entsteht nur, wenn du zusagst.
+- Mehr als 50 Mitarbeiter oder eigener Server? Wir betreiben JPClock auch auf einem Server nur für euch (dedizierte Instanz). Preis auf Anfrage.
+
+Beispiele (Monatspreis netto):
+
+- 5 Mitarbeiter: 29 €
+- 10 Mitarbeiter: 41,50 €
+- 15 Mitarbeiter: 54 €
+- 25 Mitarbeiter: 79 €
+- 50 Mitarbeiter: 141,50 €
+
+## Häufige Fragen
+
+### Ist JPClock eine digitale Stechuhr?
+
+Ja. Deine Leute stempeln Kommen, Pause und Gehen auf dem eigenen Smartphone oder im Browser am Rechner. Du siehst live, wer da ist, und am Monatsende steht alles im Monatszettel.
+
+### Was kostet JPClock?
+
+29 € im Monat, 5 Mitarbeiter inklusive. Jeder weitere 2,50 €. Admins sind kostenlos, alle Funktionen sind drin, ohne Module und ohne Einrichtungsgebühr. Alle Preise netto zzgl. USt., nur für Betriebe. Bei mehr als 50 Mitarbeitern oder eigenem Server gibt es den Preis auf Anfrage. Du kannst JPClock 30 Tage kostenlos testen, ohne Zahlungsdaten und ohne automatische Verlängerung.
+
+### Wie funktioniert die Zeiterfassung für Minijobber?
+
+Für Minijobber hinterlegst du die Monatsgrenze. Die Stunden laufen sichtbar gegen das Limit. Kurz vor der Grenze erscheint ein Hinweis in deiner Aufgabenliste. Im Schichtplan siehst du schon beim Planen, ob ein Monat über die Grenze gehen würde.
+
+### Wo liegen die Daten, und wie hilft JPClock beim Datenschutz nach DSGVO?
+
+Die App läuft auf Servern in Deutschland (Hetzner). Den Vertrag zur Auftragsverarbeitung bestätigst du direkt in der App, deine Mitarbeiter bestätigen dort die Datenschutzinformation. In der App gibt es keine Tracker.
+
+### Brauchen meine Mitarbeiter ein Passwort oder eine App aus dem App-Store?
+
+Nein. Die Anmeldung läuft ohne Passwort über einen Link aus der E-Mail. JPClock ist eine Web-App: Sie läuft im Browser und lässt sich auf den Startbildschirm legen, ganz ohne App-Store.
+
+### Gibt es ein Gleitzeitkonto in der App?
+
+Ja. Das Gleitzeitkonto rechnet jeden Monat gegen das Soll aus dem Vertrag. Feiertage, Urlaub und Krankheit senken das Soll. Zeit außerhalb der geplanten Schicht zählt erst, wenn du die Mehrzeit freigibst.
+
+### Hilft mir JPClock bei der Pflicht zur Arbeitszeiterfassung?
+
+JPClock hilft dir, die Pflicht zur Arbeitszeiterfassung zu erfüllen: Beginn, Ende und Pausen werden täglich erfasst, Änderungen laufen über Korrekturanträge und stehen im Protokoll. Was genau für deinen Betrieb gilt, klärst du im Zweifel mit deinem Steuerberater oder Anwalt.
+
+## Kontakt
+
+- Demo anfragen per E-Mail: contact.me@jpcodelabs.de
+- Anmeldung für Kunden: https://app.jpclock.de
+- Anbieter: JP Codelabs GmbH
+
+## Seiten
+
+- [Startseite](https://jpclock.de/): Funktionen, Screenshots, Datenschutz, Preise und FAQ
+- [Impressum](https://jpclock.de/impressum)
+- [Datenschutz](https://jpclock.de/datenschutz): Datenschutzerklärung der Website
